@@ -1,0 +1,21 @@
+Machine Learning Workflow
+Data Collection:
+Data collection is the first step in machine learning. In this step, we gather data from different sources such as surveys, databases, websites, or CSV files. The quality of the data directly affects the performance of the model. For this project, the student performance dataset is used for analysis and prediction.
+Data Cleaning:
+Data cleaning involves preparing the dataset for analysis. Missing values, duplicate records, and incorrect data are identified and handled. This step ensures that the dataset is accurate and consistent. Clean data helps improve the reliability of machine learning models.
+Feature Selection:
+Feature selection is the process of choosing the most relevant columns from the dataset. Features are the input variables used to make predictions. In this project, Study_Hours, Attendance, and Assignments are selected as features. Selecting useful features improves model performance and reduces complexity.
+Train-Test Split:
+The dataset is divided into training and testing sets. The training data is used to teach the model, while the testing data is used to evaluate its performance. A common split is 80% for training and 20% for testing. This helps measure how well the model works on unseen data.
+Model Training:
+Model training is the process of teaching the machine learning algorithm using the training data. The model learns patterns and relationships between the features and the target variable. In this assignment, Linear Regression is used as the machine learning algorithm. After training, the model is ready to make predictions.
+Testing:
+In the testing phase, the trained model is applied to the test dataset. The model predicts values based on the input features. These predicted values are then compared with the actual values. Testing helps determine whether the model has learned correctly.
+Evaluation:
+Evaluation measures the performance of the machine learning model. Metrics such as Mean Absolute Error (MAE) and R^2 Score are used to assess accuracy. A lower MAE indicates fewer prediction errors, while a higher R^2 Score indicates a better fit. Evaluation helps identify areas for improvement.
+Prediction:
+Prediction is the final step in the workflow. The trained model is used to predict outcomes for new data that it has not seen before. For example, student marks can be predicted based on study hours, attendance, and assignments. Predictions help in making data-driven decisions.
+
+24JR1A05M8
+
+

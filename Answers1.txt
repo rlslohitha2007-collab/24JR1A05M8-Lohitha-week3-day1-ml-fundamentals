@@ -1,0 +1,11 @@
+1. What is the slope?
+
+A. The slope is represented by the coefficients of the Linear Regression model. Each coefficient shows how much the predicted marks change when a particular feature increases by one unit, while keeping the other features constant.
+
+2. What is the intercept?
+
+A. The intercept is the starting value of the prediction when all feature values are zero. It is the point where the regression line crosses the y-axis.
+
+3. What do they mean?
+
+A. The slope indicates the influence of each feature on the target variable. A positive slope means the marks increase as the feature increases, while a negative slope means the marks decrease. The intercept provides the baseline prediction before considering the effect of any features.

@@ -1,0 +1,13 @@
+Model Evaluation:
+
+1. What is MAE?
+
+A. Mean Absolute Error is a metric used to measure the average difference between the actual values and the predicted values. It tells us how far the predictions are from the real values on average. A lower MAE indicates better model performance.
+
+2. What is R^2 Score?
+
+A. R^2 Score measures how well the model explains the variation in the target variable. Its value ranges from 0 to 1. A value closer to 1 indicates that the model fits the data well and makes accurate predictions.
+
+3. Is your model performing well?
+
+A. If the MAE is low and the R² Score is close to 1, the model is performing well. Based on the obtained evaluation metrics, the model's performance can be judged as good if it produces small prediction errors and a high R² value.
