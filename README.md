@@ -1,0 +1,1 @@
+# 24JR1A05M8-Lohitha-week3-day1-ml-fundamentals
